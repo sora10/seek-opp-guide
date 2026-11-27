@@ -101,7 +101,7 @@ for (w_mm, h_mm), d in sorted(other_dims.items(), key=lambda x: (x[0][0], x[0][1
         't': d.get('T'),
     })
 
-# Helper for static SSR rendering (100-sheet default)
+# Helper for static SSR rendering (100-sheet default, showing 5% OFF disc price!)
 def render_static_std_btn(code, tiers, kind):
     if not code or not tiers:
         return '<span class="none">—</span>'
@@ -112,7 +112,8 @@ def render_static_std_btn(code, tiers, kind):
     return (
         f'<a class="p-link {cls}" href="{url}" target="_blank" rel="noopener">'
         f'<span class="cd">{code}</span>'
-        f'<span class="pr">¥{t["price"]:,}{note}</span>'
+        f'<s class="old-pr">¥{t["price"]:,}</s>'
+        f'<span class="pr">¥{t["disc"]:,}{note}</span>'
         f'<span class="arr">↗</span></a>'
     )
 
@@ -123,7 +124,10 @@ def render_static_matrix_btn(obj, kind):
     t = tiers.get('100') or tiers.get(next(iter(tiers)))
     note = '' if '100' in tiers else f'({next(iter(tiers))})'
     url = f'https://seek-hdgvg.stores.jp/items/{t["id"]}'
-    return f'<a class="m-btn {kind}" href="{url}" target="_blank" rel="noopener">{obj["code"]} <b>¥{t["price"]:,}{note}</b></a>'
+    return (
+        f'<a class="m-btn {kind}" href="{url}" target="_blank" rel="noopener">'
+        f'{obj["code"]} <s class="old-m">¥{t["price"]:,}</s><b>¥{t["disc"]:,}{note}</b></a>'
+    )
 
 static_std_rows = []
 for item in std_data:
@@ -591,7 +595,9 @@ table.std-tbl {{
 .p-link.t-btn {{ background: #FEF3C7; border-color: #FCD34D; color: #B45309; }}
 .p-link.t-btn:hover {{ background: #D97706; color: #FFFFFF; border-color: #D97706; }}
 .p-link .cd {{ font-weight: 800; font-size: 13.5px; }}
-.p-link .pr {{ font-weight: 900; font-size: 15px; color: #0F172A; }}
+.p-link .old-pr {{ font-weight: 600; font-size: 11.5px; color: #64748B; text-decoration: line-through; opacity: 0.85; }}
+.p-link:hover .old-pr {{ color: #E2E8F0; }}
+.p-link .pr {{ font-weight: 900; font-size: 15px; color: #DC2626; }}
 .p-link:hover .pr {{ color: #FFFFFF; }}
 .p-link .arr {{ font-size: 12px; opacity: 0.75; }}
 .none {{ color: #CBD5E1; font-size: 14px; }}
@@ -648,7 +654,9 @@ table.std-tbl {{
 .m-btn.s:hover {{ background: #0284C7; color: #FFFFFF; }}
 .m-btn.t {{ background: #FEF3C7; border-color: #FCD34D; color: #B45309; }}
 .m-btn.t:hover {{ background: #D97706; color: #FFFFFF; }}
-.m-btn b {{ color: #0F172A; font-weight: 900; }}
+.m-btn .old-m {{ font-size: 10.5px; color: #64748B; font-weight: 600; text-decoration: line-through; }}
+.m-btn:hover .old-m {{ color: #E2E8F0; }}
+.m-btn b {{ color: #DC2626; font-weight: 900; }}
 .m-btn:hover b {{ color: #FFFFFF; }}
 
 /* AIO Guide & FAQ Sections */
@@ -866,8 +874,8 @@ table.full-tbl {{
 
   <!-- Section 1: Standard 17 Sizes (Pre-rendered in static HTML for SEO/AIO crawlers) -->
   <div class="sec-bar">
-    <h2>① 用途・規格から選ぶ 定番17サイズ（通常税込価格｜購入ページにて5%OFF適用）</h2>
-    <span>S＝テープなし平袋 ／ T＝テープ付き（フタ+40mm）｜ボタンをタップで購入ページへ</span>
+    <h2>① 用途・規格から選ぶ 定番17サイズ（公式ショップ限定 5%OFF税込価格）</h2>
+    <span>S＝テープなし平袋 ／ T＝テープ付き（フタ+40mm）｜ボタンをタップで5%OFF購入ページへ</span>
   </div>
   <div class="tbl-wrap">
     <table class="std-tbl">
@@ -1013,9 +1021,11 @@ function makeBtn(code, tiers, type) {{
     note = `(${{firstKey}}枚)`;
   }}
   const cls = type === 's' ? 's-btn' : 't-btn';
+  const discPrice = t.disc || Math.round(t.price * 0.95);
   return `<a class="p-link ${{cls}}" href="https://seek-hdgvg.stores.jp/items/${{t.id}}" target="_blank" rel="noopener">
     <span class="cd">${{code}}</span>
-    <span class="pr">${{fmtYen(t.price)}}${{note}}</span>
+    <s class="old-pr">${{fmtYen(t.price)}}</s>
+    <span class="pr">${{fmtYen(discPrice)}}${{note}}</span>
     <span class="arr">↗</span>
   </a>`;
 }}
@@ -1030,7 +1040,8 @@ function makeMatrixBtn(obj, type) {{
     t = obj.tiers[firstKey];
     note = `(${{firstKey}})`;
   }}
-  return `<a class="m-btn ${{type}}" href="https://seek-hdgvg.stores.jp/items/${{t.id}}" target="_blank" rel="noopener">${{obj.code}} <b>${{fmtYen(t.price)}}${{note}}</b></a>`;
+  const discPrice = t.disc || Math.round(t.price * 0.95);
+  return `<a class="m-btn ${{type}}" href="https://seek-hdgvg.stores.jp/items/${{t.id}}" target="_blank" rel="noopener">${{obj.code}} <s class="old-m">${{fmtYen(t.price)}}</s><b>${{fmtYen(discPrice)}}${{note}}</b></a>`;
 }}
 
 function render() {{
