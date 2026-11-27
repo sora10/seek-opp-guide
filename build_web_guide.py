@@ -342,6 +342,14 @@ html = f'''<!DOCTYPE html>
 <html lang="ja">
 <head>
 <meta charset="utf-8">
+<!-- Google tag (gtag.js) for GA4 & Google Search Console Auto-Verification (edge020803@gmail.com) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-VX8QSRN1D1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){{dataLayer.push(arguments);}}
+  gtag('js', new Date());
+  gtag('config', 'G-VX8QSRN1D1');
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>seek 国産・高透明OPP袋 サイズ早見表（全145品番・用途別おすすめ選び方＆公式5%OFFリンク集）</title>
 <meta name="description" content="株式会社edge運営「seek（シーク）」公式の国産・高透明0.03mm厚OPP袋サイズ早見表。A4・B5・長3・はがき・L判・トレカ・PSAローダー用など定番17規格から極小40×40mm〜特大650×800mmまで全145品番（432SKU）を完全網羅。公式ショップ限定で全品5%OFF、税込5,000円以上で送料無料。">
