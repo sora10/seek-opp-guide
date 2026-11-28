@@ -243,6 +243,7 @@ for idx, item in enumerate(std_data, start=1):
         'item': {
             '@type': 'Product',
             'name': f'seek 国産OPP袋 {item["label"]} ({item["dim"]}mm / {codes_label})',
+            'image': f'{SITE_URL}ogp.png',
             'description': f'国産・高透明0.03mm厚OPP袋。用途：{item["note"]}。袋寸法：{item["dim"]}mm。品番：{codes_label}。100枚・300枚・1,000枚セット展開。',
             'sku': t100['sku'],
             'mpn': code_primary,
@@ -257,8 +258,27 @@ for idx, item in enumerate(std_data, start=1):
                 'lowPrice': str(t100['disc']),
                 'highPrice': str(t1000['price']),
                 'offerCount': '3',
+                'priceValidUntil': '2027-12-31',
                 'availability': 'https://schema.org/InStock',
-                'seller': {'@type': 'Organization', 'name': 'seek（株式会社edge）'}
+                'seller': {'@type': 'Organization', 'name': 'seek（株式会社edge）'},
+                'shippingDetails': {
+                    '@type': 'OfferShippingDetails',
+                    'shippingRate': {'@type': 'MonetaryAmount', 'value': '330', 'currency': 'JPY'},
+                    'shippingDestination': {'@type': 'DefinedRegion', 'addressCountry': 'JP'},
+                    'deliveryTime': {
+                        '@type': 'ShippingDeliveryTime',
+                        'handlingTime': {'@type': 'QuantitativeValue', 'minValue': 0, 'maxValue': 2, 'unitCode': 'DAY'},
+                        'transitTime': {'@type': 'QuantitativeValue', 'minValue': 1, 'maxValue': 5, 'unitCode': 'DAY'}
+                    }
+                },
+                'hasMerchantReturnPolicy': {
+                    '@type': 'MerchantReturnPolicy',
+                    'applicableCountry': 'JP',
+                    'returnPolicyCategory': 'https://schema.org/MerchantReturnFiniteReturnWindow',
+                    'merchantReturnDays': 7,
+                    'returnMethod': 'https://schema.org/ReturnByMail',
+                    'returnFees': 'https://schema.org/ReturnShippingFees'
+                }
             }
         }
     })
