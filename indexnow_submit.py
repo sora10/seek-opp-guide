@@ -17,6 +17,7 @@ URLS = [
     "https://sora10.github.io/seek-opp-guide/lotto-hummel.html",
     "https://sora10.github.io/seek-opp-guide/ellesse-keith.html",
     "https://sora10.github.io/seek-opp-guide/puma-umbro.html",
+    "https://sora10.github.io/seek-opp-guide/george-steuart-tea.html",
     "https://sora10.github.io/seek-opp-guide/llms.txt",
     "https://sora10.github.io/seek-opp-guide/llms-full.txt",
     "https://sora10.github.io/seek-opp-guide/sitemap.xml",
