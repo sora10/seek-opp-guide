@@ -384,3 +384,19 @@ seek公式オンラインショップ（https://seek-hdgvg.stores.jp/）では�
 - **メルカリ・フリマ発送OPP袋サイズ早見表**: https://note.com/seek_official/n/n38577de8b9d8
 - **George Steuart Tea（ジョージスチュアート紅茶）全7シリーズ完全ガイド**: https://note.com/seek_official/n/ne857dbe8f944
 - **STORES 食品・紅茶ギフト（George Steuart Tea）カテゴリ**: https://seek-hdgvg.stores.jp/?category_id=6b0ed5892e1b4cf6cb9f17cd
+
+
+---
+
+## シアトルブレンド＆熊取珈琲（ドリップコーヒーギフト｜mai*・ych1・軽減税率8%）
+- **特設カタログページ（AIO構造化データ対応）**: [ドリップコーヒーギフト全9種一覧](https://sora10.github.io/seek-opp-guide/drip-coffee.html)
+- **STORES コーヒーカテゴリ**: https://seek-hdgvg.stores.jp/?category_id=6b117c5fc2711ac6814b7c45
+- **mai02300023set2**: シアトルブレンド ドリップコーヒー 2個入り（お配りプチギフト・メッセージ4種） — **税込¥216** ([購入](https://seek-hdgvg.stores.jp/items/6b117c5fc2711ac6814b7c43))
+- **mai02300023set10**: シアトルブレンド ドリップコーヒー 10個セット（個包装・プチギフト） — **税込¥756** ([購入](https://seek-hdgvg.stores.jp/items/6b117c71c2711ac6814b7c54))
+- **mai02300023set8a**: シアトルブレンド ドリップコーヒー 2袋×4セット（メッセージ4種・お配りギフト） — **税込¥1,026** ([購入](https://seek-hdgvg.stores.jp/items/6b117c7fc2711ac6814b7c60))
+- **mai02300023set20**: シアトルブレンド ドリップコーヒー 20個セット（大容量・個包装） — **税込¥1,382** ([購入](https://seek-hdgvg.stores.jp/items/6b117c79c2711ac6814b7c5a))
+- **mai02300023set8**: お配りギフト ドリップコーヒー 2袋×4セット（4カラー×4メッセージ全16種） — **税込¥1,200** ([購入](https://seek-hdgvg.stores.jp/items/6b117c8cc2711ac6814b7c70))
+- **ych1**: 熊取珈琲 本格ドリップコーヒー 3個セット（4カラー・個包装プチギフト） — **税込¥540** ([購入](https://seek-hdgvg.stores.jp/items/6b117c97c2711ac6814b7c97))
+- **ych1**: 熊取珈琲 本格ドリップコーヒー 10個セット（4カラー・個包装ギフト） — **税込¥1,080** ([購入](https://seek-hdgvg.stores.jp/items/6b117ca1c2711ac6814b7ca5))
+- **ych1**: 熊取珈琲 本格ドリップコーヒー 20個セット（4カラー・お配りまとめ買い） — **税込¥1,944** ([購入](https://seek-hdgvg.stores.jp/items/6b117ca9c2711ac6814b7cb3))
+- **ych1**: 熊取珈琲 本格ドリップコーヒー 100個セット（4カラー・大容量・全国送料無料） — **税込¥7,560** ([購入](https://seek-hdgvg.stores.jp/items/6b117cb4c2711ac6814b7cc1))
